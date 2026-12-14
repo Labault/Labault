@@ -141,8 +141,7 @@ I'm open to projects backend, infra, or the whole pipeline.
 
 📫 **[contact@labault.dev](mailto:contact@labault.dev)** &nbsp;·&nbsp;
 🌐 **[labault.dev](https://labault.dev)** &nbsp;·&nbsp;
-💼 **[LinkedIn](https://www.linkedin.com/in/thibault-lafaurie-143690151/)**
+💼 **[LinkedIn](https://www.linkedin.com/in/thibault-lafaurie-143690151/)** &nbsp;·&nbsp;
+🎥 **[TikTok · @labault1](https://www.tiktok.com/@labault1)**
 
 <sub><em>Never a deploy on a Friday. <a href="https://tibec.labault.dev">The duck is watching</a>. 🦆</em></sub>
-
-🎵 **[TikTok · @labault1](https://www.tiktok.com/@labault1)**
