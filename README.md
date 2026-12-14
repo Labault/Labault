@@ -144,3 +144,5 @@ I'm open to projects backend, infra, or the whole pipeline.
 💼 **[LinkedIn](https://www.linkedin.com/in/thibault-lafaurie-143690151/)**
 
 <sub><em>Never a deploy on a Friday. <a href="https://tibec.labault.dev">The duck is watching</a>. 🦆</em></sub>
+
+🎵 **[TikTok · @labault1](https://www.tiktok.com/@labault1)**
